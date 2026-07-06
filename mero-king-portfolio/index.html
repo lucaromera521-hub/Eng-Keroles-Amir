@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Keroles Amir - Software Engineer specializing in web and application development. Explore my professional work and services.">
+  <meta name="keywords" content="Web Developer, Application Development, HTML, CSS, JavaScript, React, Software Engineer">
+  <meta name="author" content="Keroles Amir">
+  <meta name="theme-color" content="#0E1E2A">
+  <link rel="canonical" href="https://mero-king-portfolio.com">
+  <link rel="shortcut icon" href="assets/images/favicon.png.jpeg" type="image/x-icon">
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Keroles Amir",
+    "jobTitle": "Software Engineer",
+    "url": "https://mero-king-portfolio.com",
+    "email": "meroking328@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/",
+      "https://github.com/meroking"
+    ]
+  }
+  </script>
+
+  <title>Eng/Keroles Amir</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="header" role="banner">
+    <div class="container header-content">
+      <div class="logo">
+        <span class="logo-text">Eng/Keroles Amir</span>
+      </div>
+      
+      <nav class="nav" role="navigation" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main>
+    
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">Hello 👋</h1>
+          <p class="hero-subtitle">I am Keroles Amir</p>
+          <p class="hero-description">
+            A passionate Software Engineer specializing in web applications. I build modern, elegant, and user-friendly solutions using the latest technologies.
+          </p>
+          
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary" role="button">View My Work</a>
+            <a href="assets/resume.pdf" download class="btn btn-secondary" role="button">Download Resume</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="hero-3d-container" id="heroCanvas"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              I am passionate about web development and creating outstanding digital experiences. I began my programming journey years ago and have since mastered many modern tools and frameworks.
+            </p>
+            <p>
+              I focus on writing clean, efficient code and delivering user-friendly interfaces. I enjoy collaborating with teams and sharing knowledge to reach strong results.
+            </p>
+          </div>
+          
+          <div class="skills">
+            <h3>Skills</h3>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">HTML & CSS</span>
+                <span class="skill-level">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 90%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-level">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 85%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">React</span>
+                <span class="skill-level">75%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 75%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">UI/UX Design</span>
+                <span class="skill-level">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Statistics -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number">3+</div>
+            <div class="stat-label">Years of Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">20+</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Satisfied Clients</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Client Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORK / PROJECTS SECTION ===== -->
+    <section id="work" class="work">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">A collection of projects I delivered with professional web solutions</p>
+        
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <img src="assets/images/project 1.png" alt="Engineer Peter Portfolio" loading="lazy" width="400" height="300">
+              <span class="project-number">01</span>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Portfolio</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Engineer Peter Portfolio</h3>
+              <p class="project-description">A professional portfolio site to showcase an engineer's work and digital identity in an attractive way.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://peter-daniel.vercel.app/" class="project-btn" target="_blank" rel="noopener noreferrer">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <img src="assets/images/project 2.png" alt="Church Preparatory Service" loading="lazy" width="400" height="300">
+              <span class="project-number">02</span>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Church Website</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Church Preparatory Service</h3>
+              <p class="project-description">A church preparatory service website with a simple and user-friendly interface.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://khidmet-3adady.vercel.app/" class="project-btn" target="_blank" rel="noopener noreferrer">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <img src="assets/images/project 3.png" alt="Servants Preparation Platform" loading="lazy" width="400" height="300">
+              <span class="project-number">03</span>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Platform</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Servants Preparation Platform</h3>
+              <p class="project-description">A platform to organize and prepare church servants with a practical and clear design.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://e3dad-khodam.vercel.app/" class="project-btn" target="_blank" rel="noopener noreferrer">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <img src="assets/images/project 4.png" alt="Preparatory Service 2" loading="lazy" width="400" height="300">
+              <span class="project-number">04</span>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Church Website</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Preparatory Service 2</h3>
+              <p class="project-description">A second version of the church preparatory service site with improved presentation and content.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://khidmet-3adady2.vercel.app/" class="project-btn" target="_blank" rel="noopener noreferrer">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <img src="assets/images/project 5.png" alt="Personal Portfolio Website" loading="lazy" width="400" height="300">
+              <span class="project-number">05</span>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Portfolio</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-description">A personal portfolio site to showcase work, logos, and projects with a customizable professional design.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://mousa-two.vercel.app/" class="project-btn" target="_blank" rel="noopener noreferrer">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <img src="assets/images/project 6.png" alt="Engineer Philip Portfolio" loading="lazy" width="400" height="300">
+              <span class="project-number">06</span>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Engineering Portfolio</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Engineer Philip Portfolio</h3>
+              <p class="project-description">A professional website for an engineer to showcase artistic work, decorations, and engineering projects.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://engineer-philip.vercel.app/" class="project-btn" target="_blank" rel="noopener noreferrer">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image-wrap">
+              <img src="assets/images/project 7.png" alt="University Learning Platform" loading="lazy" width="400" height="300">
+              <span class="project-number">07</span>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Learning Platform</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">University Learning Platform</h3>
+              <p class="project-description">A university platform for sharing files and educational video content in an organized, professional way.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://super-nova-kappa.vercel.app/" class="project-btn" target="_blank" rel="noopener noreferrer">View Project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">Have a project or question? Reach out now</p>
+        
+        <div class="contact-grid">
+          <div class="contact-action-cards">
+            <article class="action-card fade-in">
+              <div class="contact-icon email-icon">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </div>
+              <h3 class="card-title">Send Me an Email</h3>
+              <p class="card-description">For business inquiries, freelance projects, collaborations, or job opportunities, feel free to contact me by email.</p>
+              <a href="mailto:meroking328@gmail.com" class="action-button action-button--email" aria-label="Send Email">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                Send Email
+              </a>
+            </article>
+
+            <article class="action-card fade-in">
+              <div class="contact-icon whatsapp-icon">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              </div>
+              <h3 class="card-title">Contact Me on WhatsApp</h3>
+              <p class="card-description">Need to discuss a project or ask a question? Send me a WhatsApp message and I'll reply as soon as possible.</p>
+              <a href="https://wa.me/201093173378" class="action-button action-button--whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                Chat on WhatsApp
+              </a>
+            </article>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <div class="contact-card">
+              <div class="contact-icon">📧</div>
+              <h3>Email</h3>
+              <a href="mailto:meroking328@gmail.com">meroking328@gmail.com</a>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">📱</div>
+              <h3>Phone</h3>
+              <a href="https://wa.me/201093173378?text=Hello%2C%20I%20would%20like%20to%20get%20in%20touch%20with%20you" target="_blank" rel="noopener" aria-label="WhatsApp">01093173378</a>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">📍</div>
+              <h3>Location</h3>
+              <p>Minya, Egypt</p>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">🔗</div>
+              <h3>Follow me on</h3>
+              <div class="social-links">
+                <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+                <a href="https://www.facebook.com/share/1ECGdzajWC/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+                <a href="https://www.instagram.com/keroles.amir95?igsh=MWVla2MzMGE4dHhvbQ==" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <p class="copyright">&copy; <span id="year"></span> Keroles Amir. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

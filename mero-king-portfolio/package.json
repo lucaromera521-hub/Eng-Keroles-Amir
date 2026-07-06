@@ -1,0 +1,34 @@
+{
+  "name": "mero-king-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio website for Mero King - Web Developer & Student",
+  "main": "index.html",
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "personal-website",
+    "responsive",
+    "modern-design"
+  ],
+  "author": "Mero King",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meroking/mero-king-portfolio"
+  },
+  "scripts": {
+    "start": "open index.html",
+    "serve": "python -m http.server 8000"
+  },
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "JavaScript (Vanilla)",
+    "Responsive Design",
+    "Dark/Light Theme",
+    "3D CSS Animations",
+    "SEO Optimized",
+    "Accessibility (A11y)"
+  ],
+  "notes": "No build tools required - this is a static website. Use 'npm run serve' to test locally with Python."
+}
